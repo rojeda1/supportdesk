@@ -1,0 +1,25 @@
+# Node
+frontend/node_modules
+frontend/.next
+
+# Python
+backend/__pycache__
+backend/.pytest_cache
+backend/.mypy_cache
+backend/.venv
+
+# Env
+.env
+.env.local
+*.env
+
+# Docker
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode
+.idea
